@@ -1,0 +1,24 @@
+{
+  "accuracy": 0.8333333333333334,
+  "precision": 0.7756756756756756,
+  "recall": 0.944078947368421,
+  "f1": 0.8516320474777448,
+  "confusion_matrix": [
+    [
+      426,
+      166
+    ],
+    [
+      34,
+      574
+    ]
+  ],
+  "invalid_outputs": 0,
+  "num_samples": 1200,
+  "method": "full",
+  "trainable_params": 5022720,
+  "total_params": 5022720,
+  "trainable_ratio": 1.0,
+  "epochs": 2,
+  "train_samples": 9600
+}

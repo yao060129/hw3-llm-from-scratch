@@ -1,0 +1,24 @@
+{
+  "accuracy": 0.76,
+  "precision": 0.7209944751381215,
+  "recall": 0.8585526315789473,
+  "f1": 0.7837837837837838,
+  "confusion_matrix": [
+    [
+      390,
+      202
+    ],
+    [
+      86,
+      522
+    ]
+  ],
+  "invalid_outputs": 0,
+  "num_samples": 1200,
+  "method": "lora",
+  "trainable_params": 589824,
+  "total_params": 5612544,
+  "trainable_ratio": 0.10509031198686371,
+  "epochs": 1,
+  "train_samples": 9600
+}
